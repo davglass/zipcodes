@@ -69,6 +69,7 @@ var tests = {
 
             var dist2 = zipcodes.distance(62959, 62959);
             assert.equal(dist2, 0);
+            assert.equal(zipcodes.distance(10036, 10036), 0);
 
             var dist3 = zipcodes.distance(62959, 63801);
             assert.equal(dist3, 68);
